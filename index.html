@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎬 Movie Explorer</h1>
+  <button id="themeBtn">🌙</button>
+</header>
+
+<div class="search-box">
+  <input type="text" id="movieInput" placeholder="Search movies...">
+  <button onclick="searchMovies()">Search</button>
+</div>
+
+<div id="loader" class="loader hidden"></div>
+
+<h2>Search Results</h2>
+<div id="movieList" class="movie-list"></div>
+
+<h2>⭐ Favorites</h2>
+<div id="favoritesList" class="movie-list"></div>
+
+<h2>🕒 Search History</h2>
+<ul id="historyList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
